@@ -4,6 +4,10 @@
   "description": "A muted, desaturated lo-fi VS Code theme — soft lavender, sage and dusty pink, easy on the eyes for long coding sessions.",
   "version": "0.0.1",
   "publisher": "AmelitaDelaTorre",
+  "repository": {
+  "type": "git",
+  "url": "https://github.com/aemiedev/aestwave-lofi-theme"
+},
   "icon": "images/Icon.png",
   "author": {
     "name": "Amelita Dela Torre"
