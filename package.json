@@ -1,0 +1,37 @@
+{
+  "name": "aestwave-lofi-theme",
+  "displayName": "Aestwave Lo-fi Theme",
+  "description": "A muted, desaturated lo-fi VS Code theme — soft lavender, sage and dusty pink, easy on the eyes for long coding sessions.",
+  "version": "0.0.1",
+  "publisher": "AmelitaDelaTorre",
+  "icon": "images/Icon.png",
+  "author": {
+    "name": "Amelita Dela Torre"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "lofi",
+    "lo-fi",
+    "muted",
+    "pastel",
+    "lavender",
+    "purple",
+    "pink",
+    "cozy",
+    "dark theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aestwave Lo-fi Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lofi-dark-color-theme.json"
+      }
+    ]
+  },
+  "pricing": "Free"
+}
